@@ -1,0 +1,8 @@
+sklearn
+pandas
+streamlit
+matplotlib
+jupyter
+matplotlib
+numpy
+pandas
